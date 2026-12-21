@@ -733,6 +733,7 @@ impl Scene3DPaint {
             mip_level_count: 1,
             sample_count: 1,
             dimension: wgpu::TextureDimension::D2,
+            texture_binding_view_dimension: None,
             format: SCENE_COLOR_FORMAT,
             usage: wgpu::TextureUsages::RENDER_ATTACHMENT | wgpu::TextureUsages::TEXTURE_BINDING,
             view_formats: &[],
@@ -746,6 +747,7 @@ impl Scene3DPaint {
                     mip_level_count: 1,
                     sample_count,
                     dimension: wgpu::TextureDimension::D2,
+                    texture_binding_view_dimension: None,
                     format: SCENE_COLOR_FORMAT,
                     usage: wgpu::TextureUsages::RENDER_ATTACHMENT,
                     view_formats: &[],
@@ -770,6 +772,7 @@ impl Scene3DPaint {
                 mip_level_count: 1,
                 sample_count,
                 dimension: wgpu::TextureDimension::D2,
+                texture_binding_view_dimension: None,
                 format: SCENE_DEPTH_FORMAT,
                 usage: depth_usage,
                 view_formats: &[],
@@ -1762,6 +1765,7 @@ fn build_occlusion_resources(
         mip_level_count: 1,
         sample_count: 1,
         dimension: wgpu::TextureDimension::D2,
+        texture_binding_view_dimension: None,
         format: if packed {
             SCENE_OCC_PACKED_FORMAT
         } else {
@@ -1779,6 +1783,7 @@ fn build_occlusion_resources(
                 mip_level_count: 1,
                 sample_count: 1,
                 dimension: wgpu::TextureDimension::D2,
+                texture_binding_view_dimension: None,
                 format: SCENE_OCC_PACKED_DEPTH_FORMAT,
                 usage: wgpu::TextureUsages::RENDER_ATTACHMENT,
                 view_formats: &[],

@@ -80,7 +80,7 @@ tracing = { version = "0.1", optional = true }
 # named uniform routing and Rust↔WGSL drift detection (issue #99).
 # Version pinned to match wgpu 30.x's bundled naga and the vulkano/ash
 # backends' pins, so every backend parses identical syntax.
-naga = { version = "30", features = ["wgsl-in"], optional = true }
+naga = { version = "31", features = ["wgsl-in"], optional = true }
 usvg = { version = "0.48.1", default-features = false }
 # Polygon boolean ops for resolving SVG clip-path geometry at
 # tessellation time (the engine geo's BooleanOps adopted). Pure Rust.

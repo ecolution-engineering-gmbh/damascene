@@ -1625,6 +1625,7 @@ impl<A: WinitWgpuApp> ApplicationHandler for Host<A> {
                 experimental_features: wgpu::ExperimentalFeatures::default(),
                 memory_hints: wgpu::MemoryHints::Performance,
                 trace: wgpu::Trace::Off,
+                default_queue: wgpu::QueueDescriptor::default(),
             })) {
                 Ok(pair) => pair,
                 Err(err) => {

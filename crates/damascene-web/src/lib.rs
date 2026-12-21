@@ -2257,6 +2257,7 @@ mod web_entry {
                         experimental_features: wgpu::ExperimentalFeatures::default(),
                         memory_hints: wgpu::MemoryHints::Performance,
                         trace: wgpu::Trace::Off,
+                        default_queue: wgpu::QueueDescriptor::default(),
                     })
                     .await
                 {

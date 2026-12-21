@@ -26,7 +26,7 @@ damascene-winit = { version = "0.9.0", path = "../damascene-winit" }
 # is installed.
 log = "0.4"
 pollster = "1.0"
-wgpu = "30"
+wgpu = "31"
 # `DAMASCENE_HEADLESS_SHOT=shot.png` writes the settled frame as PNG;
 # the same version the wgpu backend's render tests use.
 png = "0.18"

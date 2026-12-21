@@ -20,7 +20,7 @@ path = "src/lib.rs"
 # `log` facade for runtime diagnostics (debug-build glyph-warmup cliff).
 log = "0.4"
 damascene-core = { version = "0.9.0", path = "../damascene-core", default-features = false, features = ["shader-introspect"] }
-wgpu = "30"
+wgpu = "31"
 bytemuck = { version = "1.21", features = ["derive"] }
 cosmic-text = "0.19"
 ttf-parser = "0.25.1"
@@ -37,7 +37,7 @@ web-time = "1"
 # inert, wgpu's types are truthfully neither, and `WasmNotSendSync`
 # asks for nothing (see `damascene_core::threading`).
 [target.'cfg(target_arch = "wasm32")'.dependencies]
-wgpu = { version = "30", features = ["fragile-send-sync-non-atomic-wasm"] }
+wgpu = { version = "31", features = ["fragile-send-sync-non-atomic-wasm"] }
 
 [features]
 # Forwards to `damascene-core/profiling`. Off by default; flip on to enable
